@@ -265,7 +265,7 @@ footer {
 }
 
 @media (hover: hover) {
-  .courses article:hover, .learning-card:hover, .workbook-card:hover {
+  .plans article:hover, .courses article:hover, .learning-card:hover, .workbook-card:hover {
     border-color: #f6cf7b;
     box-shadow: 0 10px 28px #26051388, 0 0 18px #f6cf7b42;
   }
@@ -283,20 +283,16 @@ footer {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .courses article.scroll-reveal, .learning-card.scroll-reveal, .workbook-card.scroll-reveal {
+  .plans article.scroll-reveal, .courses article.scroll-reveal, .learning-card.scroll-reveal, .workbook-card.scroll-reveal {
     transition: opacity .65s ease-out, transform .65s ease-out,
       translate .28s ease, border-color .3s ease, box-shadow .3s ease;
-    transition-delay: var(--reveal-delay, 0s), var(--reveal-delay, 0s), 0s, 0s, 0s;
+    transition-delay: 0s;
   }
 
-  .courses article:nth-child(2), .learning-card:nth-child(2) { --reveal-delay: .09s; }
-  .courses article:nth-child(3), .learning-card:nth-child(3) { --reveal-delay: .18s; }
-  .learning-card:nth-child(4) { --reveal-delay: .27s; }
-  .learning-card:nth-child(5) { --reveal-delay: .36s; }
 }
 
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .courses article:hover, .learning-card:hover, .workbook-card:hover { translate: 0 -5px; }
+  .plans article:hover, .courses article:hover, .learning-card:hover, .workbook-card:hover { translate: 0 -5px; }
 }
 
 
@@ -593,7 +589,6 @@ footer {
 
 
 @media (prefers-reduced-motion: no-preference) {
-  .workbook-card:nth-child(2) { --reveal-delay: .12s; }
 }
 
 
@@ -618,8 +613,6 @@ footer {
     transition: transform .3s ease, box-shadow .3s ease;
   }
 
-  .workbook-card.scroll-visible .workbooks-preview { animation: cover-rise .65s ease-out both; }
-  .workbook-card:nth-child(2) .workbooks-preview { animation-delay: .12s; }
   .workbooks-viewer[open] { animation: cover-rise .24s ease-out both; }
 
   @keyframes cover-rise {
