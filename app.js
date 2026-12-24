@@ -32,14 +32,22 @@ if (document.querySelector('#picker')) {
       goalStep.querySelector('input').focus()
       return
     }
-    const title = document.createElement('strong')
+    const title = result.querySelector('strong')
     title.textContent = 'Вам подойдёт «' + course + '»'
-    const link = document.createElement('a')
-    link.href = 'https://t.me/tadarruj_manager?text=' + encodeURIComponent('Здравствуйте! Хочу узнать об обучении на курсе «' + course + '».')
-    link.textContent = 'Спросить о курсе в Telegram'
-    result.replaceChildren(title, document.createElement('br'), link)
+    result.querySelector('p').textContent = {
+      'Чтение с нуля': 'Вы начнёте с арабских букв по методичке Tadarruj.',
+      'Тасхих': 'Вы уже читаете и хотите поработать над ошибками.',
+      'Таджвид': 'Вы уже читаете и хотите освоить правила таджвида.'
+    }[course]
+    function updateDraft() {
+      const {who, mode} = picker.elements
+      const message = `Здравствуйте! Интересует курс «${course}». ${who.value}. Формат занятий — ${mode.value.toLowerCase()}. Подскажите, пожалуйста, стоимость и расписание.`
+      result.querySelector('a').href = 'https://t.me/tadarruj_manager?text=' + encodeURIComponent(message)
+    }
+    result.onchange = updateDraft
+    updateDraft()
     showStep(null)
-    link.focus()
+    title.focus()
   })
   back.addEventListener('click', () => {
     if (!result.hidden) picker.reset()
@@ -121,9 +129,3 @@ if (workbookViewer) {
     if (event.target === workbookViewer) workbookViewer.close()
   })
 }
-
-
-
-
-
-

@@ -748,3 +748,35 @@ footer {
     box-shadow: 0 8px 24px #24041455, 0 0 18px #f6cf7b60;
   }
 }
+body{font-family:Arial,sans-serif}
+.hero{background:linear-gradient(100deg,#500611d9,#920b1e40),url(lattice.svg),radial-gradient(ellipse at 71% 42%,#bd2433,#830a1b 54%,#420716)}
+.hero h1{font:400 clamp(45px,5.9vw,89px)/1.01 Georgia,serif;letter-spacing:-.045em}
+.hero .lead{max-width:44ch}
+.hero-art{filter:drop-shadow(0 24px 32px #29000a55)}
+@media(min-width:1150px){
+.site-header .menu-toggle{display:none}
+.site-header nav{position:static;display:flex;gap:clamp(14px,1.9vw,32px);width:auto;background:none;padding:0;border:0;visibility:visible;opacity:1;transform:none;pointer-events:auto;overflow:visible;font-size:15px}
+.site-header nav a,.site-header nav a+a{padding:12px 0;border:none}
+}
+@media(max-width:760px){.hero h1{font-size:clamp(39px,12vw,66px)}}
+.faq{max-width:940px}
+.faq h2{margin-bottom:32px}
+.faq details{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 0;display:flex;justify-content:space-between;gap:20px;font-size:clamp(17px,2vw,22px)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:'+';color:var(--gold)}
+.faq details[open] summary:after{content:'−'}
+.faq p{margin:0 0 26px;color:#f6dfe3;max-width:65ch}
+#result p{max-width:42ch}
+.choices{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+#result label{display:grid;gap:6px;flex:1 1 155px;padding:0;border:0;background:none}
+select{font:16px Arial;padding:12px 6px;border-radius:8px;background:#fff8eb;color:#580a1a;min-width:0;width:100%}
+#result a.button{color:#470916;padding:14px 16px}
+.contact dd{color:var(--gold)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+.workbooks-preview .cover-art{transition:transform .35s}
+.workbooks-preview:hover .cover-art{transform:perspective(800px) rotateY(-14deg) translateY(-5px)}
+}
+@media(min-width:1150px){.site-header nav{box-shadow:none;backdrop-filter:none}} .hero-art{filter:none}
+#result a.button{background:linear-gradient(110deg,#ffe3a0,#e4af51);white-space:normal;text-align:center} #result strong{display:block;scroll-margin-top:105px}
+@media(max-width:370px){.site-header .brand small,.menu-toggle .menu-label{display:none}.site-header .menu-toggle{width:38px;justify-content:center}.site-header .brand{font-size:14px}}

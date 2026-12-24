@@ -11,7 +11,7 @@
 <body>
 <header class="site-header"><div class="wrap bar">
 <a class="brand" href="#"><span class="emblem"><img src="tadarruj.png" alt=""></span><span>Tadarruj<small>Центр изучения Корана</small></span></a>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span class="menu-label">Меню</span></button><nav id="site-nav" aria-label="Разделы"><a href="#courses">Курсы</a><a href="#approach">Как проходит обучение</a><a href="#workbooks">Методички</a><a href="#pick">Подбор курса</a><a href="#contact">Контакты</a></nav>
+<button class="menu-toggle" aria-label="Меню" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span class="menu-label">Меню</span></button><nav id="site-nav" aria-label="Разделы"><a href="#courses">Курсы</a><a href="#approach">Обучение</a><a href="#workbooks">Методички</a><a href="#pick">Подбор курса</a><a href="#faq">Вопросы</a><a href="#contact">Контакты</a></nav>
 <a class="button red" href="https://t.me/tadarruj_manager">Записаться</a>
 </div></header><div class="menu-backdrop" aria-hidden="true"></div>
 <main>
@@ -20,9 +20,9 @@
 <div class="intro">
 <p class="bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
 <p class="place">Центр изучения Корана · Махачкала</p>
-<h1>Учитесь читать<br>Коран<br><span>с первых букв</span></h1>
-<p class="lead">Онлайн-занятия для детей и взрослых. Начните с арабского алфавита или продолжите обучение на курсах исправления чтения и таджвида.</p>
-<div class="actions"><a class="button light" href="#pick">Подобрать курс</a><a class="button outline" href="#courses">Смотреть направления</a></div>
+<h1>Учитесь читать<br>Коран<br>с первых букв</h1>
+<p class="lead">Онлайн-уроки для детей и взрослых в Zoom. Начните с алфавита или улучшайте чтение с преподавателем и куратором.</p>
+<div class="actions"><a class="button light" href="#pick">Подобрать курс</a><a class="button outline" href="#courses">Все курсы ↓</a></div>
 <ul class="features"><li>В группе</li><li>Индивидуально</li><li>С куратором</li></ul>
 </div>
 <figure class="hero-art" aria-label="Tadarruj — центр изучения Корана">
@@ -124,10 +124,24 @@
 <label><input type="radio" name="goal" value="correct" required> Исправить ошибки в чтении</label>
 <label><input type="radio" name="goal" value="rules" required> Изучить правила таджвида</label>
 </fieldset>
-<div id="result" aria-live="polite" hidden></div>
+<div id="result" hidden>
+<strong tabindex="-1"></strong><p></p>
+<div class="choices">
+<label>Для кого<select name="who"><option>Для себя</option><option>Для ребёнка</option></select></label>
+<label>Формат<select name="mode"><option>В группе</option><option>Индивидуально</option><option>Пока не знаю</option></select></label>
+</div>
+<a class="button light">Написать в Telegram ↗</a>
+</div>
 <div class="form-actions"><button class="button red" id="next">Продолжить</button><button class="back" type="button" id="back" hidden>Назад</button></div>
 </form>
 </div>
+</section>
+<section id="faq" class="wrap section faq">
+<h2>Вопросы о занятиях</h2>
+<details><summary>Можно начать, если я не знаю арабских букв?</summary><p>Да. На курсе «Чтение Корана с нуля» вы начнёте с алфавита и постепенно перейдёте к чтению по методичке Tadarruj.</p></details>
+<details><summary>Чем тасхих отличается от таджвида?</summary><p>Выберите тасхих, если уже читаете и хотите исправить ошибки. На курсе таджвида вы изучите правила чтения Корана.</p></details>
+<details><summary>Где повторить пройденный урок?</summary><p>Записи занятий доступны в Telegram по номерам и темам. Вопросы по домашней работе можно задать куратору.</p></details>
+<details><summary>Как узнать стоимость и расписание?</summary><p><a href="#pick">Подберите курс</a> и укажите удобный формат. В Telegram откроется готовый вопрос менеджеру. Перед отправкой его можно изменить.</p></details>
 </section>
 <section id="contact" class="wrap section contact">
 <div><h2>Запись на занятия</h2><a class="button red" href="https://t.me/tadarruj_manager">Написать в Telegram ↗</a></div>
@@ -150,30 +164,3 @@
 </dialog>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
