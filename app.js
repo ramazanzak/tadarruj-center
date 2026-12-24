@@ -60,7 +60,7 @@ if (document.querySelector('#picker')) {
   })
 }
 
-const revealItems = document.querySelectorAll('.features li, .section-head, .courses article, .plans article, .learning-section h2, .learning-card, .workbooks-heading, .workbook-card, .picker-panel, .contact > *, footer .bar')
+const revealItems = document.querySelectorAll('.features li, .section-head, .courses article, .plans article, #fees > p, .learning-section h2, .learning-card, .workbooks-heading, .workbook-card, .picker-panel, .contact > *, footer .bar')
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const observer = new IntersectionObserver((entries) => {
     for (const entry of entries) {
