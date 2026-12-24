@@ -39,8 +39,12 @@ if (document.querySelector('#picker')) {
       'Тасхих': 'Вы уже читаете и хотите поработать над ошибками.',
       'Таджвид': 'Вы уже читаете и хотите освоить правила таджвида.'
     }[course]
+    const {who, mode} = picker.elements
     function updateDraft() {
-      const {who, mode} = picker.elements
+      const child = who.selectedIndex === 1
+      mode.disabled = child
+      if (child) mode.selectedIndex = 1
+
       const message = `Здравствуйте! Интересует курс «${course}». ${who.value}. Формат занятий — ${mode.value.toLowerCase()}. Подскажите, пожалуйста, стоимость и расписание.`
       result.querySelector('a').href = 'https://t.me/tadarruj_manager?text=' + encodeURIComponent(message)
     }
